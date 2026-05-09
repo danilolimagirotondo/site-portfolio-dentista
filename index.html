@@ -1,0 +1,2240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Nacar Studio Dental, Especialistas em lentes de contato dental em São Paulo. Lentes ultrafinas de porcelana com planejamento digital e resultado natural.">
+  <meta name="theme-color" content="#682942">
+  <title>Nacar Studio Dental, Lentes de Contato Dental em São Paulo</title>
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Nacar Studio Dental, Lentes de Contato Dental em São Paulo">
+  <meta property="og:description"
+    content="Lentes ultrafinas de porcelana com planejamento digital e resultado natural. Avaliação gratuita em São Paulo.">
+  <meta property="og:image" content="assets/images/og-image.webp">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="assets/images/og-image.webp">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=Quicksand:wght@500;600;700&display=swap"
+    rel="stylesheet">
+
+  <style>
+    :root {
+      --primary-wine: #682942;
+      --primary-pink: #CC587C;
+      --secondary-navy: #153F56;
+      --support-peach: #F2D8C2;
+      --support-cream: #F2E6DF;
+      --text-primary: #1A1A1A;
+      --text-muted: #6B5560;
+      --white: #FFFFFF;
+      --success: #3D8B6E;
+      --error: #B23A48;
+
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 20px;
+      --radius-xl: 24px;
+      --radius-full: 999px;
+
+      --shadow-sm: 0 2px 8px rgba(104, 41, 66, 0.06);
+      --shadow-md: 0 4px 16px rgba(104, 41, 66, 0.08);
+      --shadow-lg: 0 12px 32px rgba(104, 41, 66, 0.12);
+      --shadow-cta: 0 4px 16px rgba(204, 88, 124, 0.25);
+
+      --font-display: 'Fraunces', Georgia, serif;
+      --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-rounded: 'Quicksand', 'Inter', sans-serif;
+
+      --container-max: 1200px;
+      --transition: 200ms ease;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 80px;
+    }
+
+    body {
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--text-primary);
+      background-color: var(--support-cream);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    img,
+    svg {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: var(--primary-pink);
+      text-decoration: none;
+      transition: color var(--transition);
+    }
+
+    a:hover {
+      color: var(--primary-wine);
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    textarea:focus-visible {
+      outline: 3px solid var(--primary-pink);
+      outline-offset: 2px;
+      border-radius: var(--radius-sm);
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 0 20px;
+      padding-left: max(20px, env(safe-area-inset-left));
+      padding-right: max(20px, env(safe-area-inset-right));
+    }
+
+    @media (min-width: 480px) {
+      .container {
+        padding-left: max(24px, env(safe-area-inset-left));
+        padding-right: max(24px, env(safe-area-inset-right));
+      }
+    }
+
+    /* TYPOGRAPHY */
+    h1,
+    h2,
+    h3,
+    h4 {
+      font-family: var(--font-display);
+      color: var(--primary-wine);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      hyphens: none;
+    }
+
+    h1 {
+      font-size: clamp(30px, 6vw, 52px);
+      font-weight: 700;
+      line-height: 1.15;
+      word-wrap: break-word;
+      overflow-wrap: break-word;
+    }
+
+    h2 {
+      font-size: clamp(26px, 4.5vw, 40px);
+      font-weight: 700;
+    }
+
+    h3 {
+      font-size: clamp(22px, 2.5vw, 28px);
+      font-weight: 600;
+    }
+
+    h4 {
+      font-size: 20px;
+      font-weight: 600;
+    }
+
+    p {
+      color: var(--text-primary);
+      line-height: 1.6;
+    }
+
+    .lead {
+      font-size: 18px;
+      color: var(--text-muted);
+    }
+
+    /* BUTTONS */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      padding: 14px 32px;
+      font-family: var(--font-body);
+      font-size: 16px;
+      font-weight: 600;
+      border-radius: var(--radius-full);
+      border: 2px solid transparent;
+      cursor: pointer;
+      transition: all var(--transition);
+      text-align: center;
+      line-height: 1.2;
+    }
+
+    .btn-primary {
+      background-color: var(--primary-pink);
+      color: var(--white);
+      box-shadow: var(--shadow-cta);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--primary-wine);
+      color: var(--white);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(104, 41, 66, 0.3);
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      color: var(--primary-wine);
+      border-color: var(--primary-wine);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--primary-wine);
+      color: var(--white);
+    }
+
+    .btn-large {
+      min-height: 56px;
+      padding: 18px 30px;
+      font-size: 17px;
+    }
+
+    /* HEADER */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: rgba(242, 230, 223, 0.95);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(104, 41, 66, 0.08);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-rounded);
+      font-weight: 700;
+      font-size: 20px;
+      color: var(--primary-wine);
+    }
+
+    .logo:hover {
+      color: var(--primary-wine);
+    }
+
+    .logo-mark {
+      width: 36px;
+      height: 36px;
+      flex-shrink: 0;
+    }
+
+    .nav-toggle {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 5px;
+      width: 44px;
+      height: 44px;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      padding: 10px;
+    }
+
+    .nav-toggle span {
+      display: block;
+      width: 100%;
+      height: 2px;
+      background-color: var(--primary-wine);
+      border-radius: 2px;
+      transition: transform var(--transition), opacity var(--transition);
+    }
+
+    .nav-toggle[aria-expanded="true"] span:nth-child(1) {
+      transform: translateY(7px) rotate(45deg);
+    }
+
+    .nav-toggle[aria-expanded="true"] span:nth-child(2) {
+      opacity: 0;
+    }
+
+    .nav-toggle[aria-expanded="true"] span:nth-child(3) {
+      transform: translateY(-7px) rotate(-45deg);
+    }
+
+    .nav-menu {
+      display: none;
+      position: absolute;
+      top: 72px;
+      left: 0;
+      right: 0;
+      background-color: var(--support-cream);
+      flex-direction: column;
+      padding: 16px 24px 32px;
+      border-bottom: 1px solid rgba(104, 41, 66, 0.08);
+      box-shadow: var(--shadow-md);
+    }
+
+    .nav-menu[data-open="true"] {
+      display: flex;
+    }
+
+    .nav-menu a {
+      display: block;
+      padding: 14px 0;
+      color: var(--primary-wine);
+      font-weight: 500;
+      border-bottom: 1px solid rgba(104, 41, 66, 0.08);
+      min-height: 44px;
+    }
+
+    .nav-menu a:last-of-type {
+      border-bottom: none;
+    }
+
+    .nav-menu .btn {
+      margin-top: 16px;
+    }
+
+    .nav-menu .btn-primary {
+      color: var(--white);
+    }
+
+    .nav-menu .btn-primary:hover {
+      color: var(--white);
+    }
+
+    /* HERO */
+    .hero {
+      padding: 64px 0 80px;
+      background: linear-gradient(180deg, var(--support-cream) 0%, var(--support-peach) 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-inner {
+      display: grid;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero-tagline {
+      display: inline-block;
+      font-family: var(--font-rounded);
+      font-weight: 600;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--primary-pink);
+      background-color: rgba(204, 88, 124, 0.1);
+      padding: 8px 16px;
+      border-radius: var(--radius-full);
+      margin-bottom: 24px;
+    }
+
+    .hero h1 {
+      margin-bottom: 24px;
+    }
+
+    .hero-subtitle {
+      font-size: 18px;
+      color: var(--text-muted);
+      margin-bottom: 32px;
+      max-width: 560px;
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 32px;
+    }
+
+    .hero-trust {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      color: var(--text-muted);
+      font-size: 14px;
+      align-items: flex-start;
+    }
+
+    .hero-trust-item {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .hero-trust-item svg {
+      color: var(--primary-pink);
+      flex-shrink: 0;
+    }
+
+    .hero-visual {
+      position: relative;
+      aspect-ratio: 4/5;
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .hero-visual img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* SECTIONS GENERIC */
+    section {
+      padding: 64px 0;
+    }
+
+    .section-bg-white {
+      background-color: var(--white);
+    }
+
+    .section-bg-cream {
+      background-color: var(--support-cream);
+    }
+
+    .section-bg-peach {
+      background-color: var(--support-peach);
+    }
+
+    .section-bg-wine {
+      background-color: var(--primary-wine);
+      color: var(--support-cream);
+    }
+
+    .section-bg-wine h1,
+    .section-bg-wine h2,
+    .section-bg-wine h3,
+    .section-bg-wine h4 {
+      color: var(--white);
+    }
+
+    .section-bg-wine p {
+      color: var(--support-peach);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 800px;
+      margin: 0 auto 48px;
+    }
+
+    .section-header h2 {
+      margin-bottom: 16px;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 18px;
+    }
+
+    .section-bg-wine .section-header p {
+      color: var(--support-peach);
+    }
+
+    /* O QUE SAO */
+    .lentes-content {
+      display: grid;
+      gap: 32px;
+    }
+
+    .lentes-text p {
+      margin-bottom: 16px;
+      font-size: 17px;
+      line-height: 1.7;
+    }
+
+    .lentes-list {
+      margin-top: 24px;
+      display: grid;
+      gap: 12px;
+    }
+
+    .lentes-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 12px 16px;
+      background-color: var(--support-cream);
+      border-radius: var(--radius-md);
+      line-height: 1.5;
+    }
+
+    .check-icon {
+      color: var(--primary-pink);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .lentes-callout {
+      padding: 28px;
+      background-color: var(--support-peach);
+      border-radius: var(--radius-lg);
+      border-left: 4px solid var(--primary-pink);
+      margin-top: 24px;
+      font-size: 17px;
+      color: var(--primary-wine);
+      font-weight: 500;
+    }
+
+    .lentes-callout-full {
+      padding: 28px;
+      background-color: var(--support-peach);
+      border-radius: var(--radius-lg);
+      border-left: 4px solid var(--primary-pink);
+      margin-top: 32px;
+      font-size: 17px;
+      color: var(--primary-wine);
+      font-weight: 500;
+      max-width: 720px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .lentes-aside {
+      display: grid;
+      gap: 24px;
+    }
+
+    .lentes-image {
+      aspect-ratio: 1/1;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+    }
+
+    .lentes-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .lentes-aside .lentes-callout {
+      margin-top: 0;
+    }
+
+    /* DIFERENCIAIS */
+    .features-grid {
+      display: grid;
+      gap: 24px;
+    }
+
+    .feature-card {
+      background-color: var(--white);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-sm);
+      border: 1px solid rgba(242, 216, 194, 0.5);
+      transition: transform var(--transition), box-shadow var(--transition);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .feature-image {
+      aspect-ratio: 3/2;
+      overflow: hidden;
+      background-color: var(--support-cream);
+    }
+
+    .feature-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 400ms ease;
+    }
+
+    .feature-card:hover .feature-image img {
+      transform: scale(1.05);
+    }
+
+    .feature-body {
+      padding: 28px 32px 32px;
+    }
+
+    .feature-number {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 48px;
+      height: 48px;
+      background-color: rgba(204, 88, 124, 0.12);
+      color: var(--primary-pink);
+      border-radius: var(--radius-full);
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 20px;
+      margin-bottom: 20px;
+    }
+
+    .feature-card h3 {
+      margin-bottom: 12px;
+    }
+
+    .feature-card p {
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* SOBRE A DRA. */
+    .sobre-grid {
+      display: grid;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .sobre-image {
+      aspect-ratio: 4/5;
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      background: linear-gradient(135deg, var(--support-peach) 0%, var(--primary-pink) 100%);
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .sobre-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .sobre-image-placeholder {
+      width: 50%;
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    .sobre-badge {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      background-color: var(--white);
+      padding: 12px 18px;
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-md);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--primary-wine);
+    }
+
+    .sobre-badge strong {
+      display: block;
+      color: var(--primary-pink);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 2px;
+    }
+
+    .sobre-content h2 {
+      margin-bottom: 16px;
+    }
+
+    .sobre-content p {
+      color: var(--text-muted);
+      font-size: 17px;
+      line-height: 1.7;
+      margin-bottom: 16px;
+    }
+
+    .sobre-credentials {
+      display: grid;
+      gap: 12px;
+      margin-top: 24px;
+      padding: 24px;
+      background-color: var(--support-cream);
+      border-radius: var(--radius-md);
+      border-left: 4px solid var(--primary-pink);
+    }
+
+    .sobre-credentials li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      color: var(--primary-wine);
+      font-weight: 500;
+    }
+
+    /* PROCESSO */
+    .process-list {
+      display: grid;
+      gap: 16px;
+      counter-reset: process;
+    }
+
+    .process-step {
+      display: grid;
+      grid-template-columns: 44px 1fr;
+      gap: 16px 14px;
+      padding: 20px;
+      background-color: var(--white);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-sm);
+      border: 1px solid rgba(242, 216, 194, 0.5);
+      align-items: center;
+    }
+
+    .process-image {
+      grid-column: 1 / -1;
+      aspect-ratio: 3/2;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      margin-bottom: 4px;
+    }
+
+    .process-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    @media (min-width: 768px) {
+      .process-step {
+        grid-template-columns: 200px auto 1fr;
+        gap: 24px;
+        align-items: center;
+      }
+
+      .process-image {
+        grid-column: 1;
+        grid-row: 1;
+        margin-bottom: 0;
+        aspect-ratio: 1/1;
+        width: 200px;
+      }
+
+      .process-step-number {
+        grid-column: 2;
+      }
+
+      .process-step-text {
+        grid-column: 3;
+      }
+    }
+
+    .process-step-number {
+      width: 44px;
+      height: 44px;
+      background: linear-gradient(135deg, var(--primary-pink) 0%, var(--primary-wine) 100%);
+      color: var(--white);
+      border-radius: var(--radius-full);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 18px;
+      flex-shrink: 0;
+      box-shadow: var(--shadow-cta);
+    }
+
+    .process-step h3 {
+      margin-bottom: 8px;
+      font-size: 19px;
+      line-height: 1.3;
+    }
+
+    @media (min-width: 768px) {
+      .process-step-number {
+        width: 56px;
+        height: 56px;
+        font-size: 22px;
+      }
+
+      .process-step h3 {
+        font-size: 22px;
+      }
+    }
+
+    .process-step p {
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* ANTES E DEPOIS */
+    .ba-grid {
+      display: grid;
+      gap: 24px;
+    }
+
+    .ba-card {
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      position: relative;
+      background-color: var(--white);
+      box-shadow: var(--shadow-md);
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+
+    .ba-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .ba-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2px;
+      background-color: var(--white);
+    }
+
+    .ba-half {
+      position: relative;
+      aspect-ratio: 3/4;
+      overflow: hidden;
+    }
+
+    @media (min-width: 480px) {
+      .ba-half {
+        aspect-ratio: 1/1;
+      }
+    }
+
+    .ba-half img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .ba-label {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      padding: 4px 10px;
+      border-radius: var(--radius-full);
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+
+    @media (min-width: 480px) {
+      .ba-label {
+        top: 12px;
+        left: 12px;
+        padding: 6px 12px;
+        font-size: 12px;
+      }
+    }
+
+    .ba-label.antes {
+      background-color: rgba(104, 41, 66, 0.85);
+      color: var(--white);
+    }
+
+    .ba-label.depois {
+      background-color: rgba(204, 88, 124, 0.9);
+      color: var(--white);
+    }
+
+    .ba-caption {
+      padding: 16px 20px;
+      font-size: 14px;
+      color: var(--text-muted);
+      text-align: center;
+      background-color: var(--white);
+    }
+
+    .ba-support {
+      text-align: center;
+      max-width: 720px;
+      margin: 32px auto 0;
+      color: var(--text-muted);
+      font-size: 17px;
+      line-height: 1.7;
+    }
+
+    /* PARA QUEM */
+    .indicacao-grid {
+      display: grid;
+      gap: 32px;
+    }
+
+    .indicacao-card {
+      padding: 32px;
+      border-radius: var(--radius-lg);
+      background-color: var(--white);
+      box-shadow: var(--shadow-sm);
+      border: 1px solid rgba(242, 216, 194, 0.5);
+    }
+
+    .indicacao-card.indicado {
+      border-top: 4px solid var(--success);
+    }
+
+    .indicacao-card.nao-indicado {
+      border-top: 4px solid var(--error);
+    }
+
+    .indicacao-card h3 {
+      margin-bottom: 16px;
+    }
+
+    .indicacao-card ul {
+      display: grid;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    .indicacao-card li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      line-height: 1.5;
+    }
+
+    .indicacao-card .check-icon.success {
+      color: var(--success);
+    }
+
+    .indicacao-card p {
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* FAQ */
+    .faq-list {
+      display: grid;
+      gap: 12px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .faq-item {
+      background-color: var(--white);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid rgba(242, 216, 194, 0.6);
+      transition: box-shadow var(--transition);
+    }
+
+    .faq-item[open] {
+      box-shadow: var(--shadow-md);
+    }
+
+    .faq-summary {
+      padding: 20px 24px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      font-weight: 600;
+      font-size: 17px;
+      color: var(--primary-wine);
+      list-style: none;
+      min-height: 44px;
+      transition: background-color var(--transition);
+    }
+
+    .faq-summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-summary:hover {
+      background-color: var(--support-cream);
+    }
+
+    .faq-icon {
+      flex-shrink: 0;
+      width: 24px;
+      height: 24px;
+      color: var(--primary-pink);
+      transition: transform var(--transition);
+    }
+
+    .faq-item[open] .faq-icon {
+      transform: rotate(45deg);
+    }
+
+    .faq-answer {
+      padding: 0 24px 20px;
+      color: var(--text-muted);
+      line-height: 1.7;
+    }
+
+    /* CTA FINAL */
+    .cta-final {
+      text-align: center;
+      position: relative;
+      background-image:
+        linear-gradient(rgba(104, 41, 66, 0.88), rgba(104, 41, 66, 0.92)),
+        url('assets/images/cta-bg.webp');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+
+    .cta-final>.container {
+      position: relative;
+      z-index: 1;
+    }
+
+    .cta-final h2 {
+      margin-bottom: 20px;
+      color: var(--white);
+    }
+
+    .cta-final p {
+      font-size: 18px;
+      max-width: 640px;
+      margin: 0 auto 32px;
+      color: var(--support-peach);
+      line-height: 1.7;
+    }
+
+    .cta-final-buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .cta-final-buttons .btn-primary {
+      background-color: var(--white);
+      color: var(--primary-wine);
+    }
+
+    .cta-final-buttons .btn-primary:hover {
+      background-color: var(--primary-pink);
+      color: var(--white);
+    }
+
+    .cta-final-buttons .btn-secondary {
+      background-color: transparent;
+      color: var(--white);
+      border-color: var(--white);
+    }
+
+    .cta-final-buttons .btn-secondary:hover {
+      background-color: var(--white);
+      color: var(--primary-wine);
+    }
+
+    /* WHATSAPP FLOAT */
+    .whatsapp-float {
+      position: fixed;
+      bottom: max(20px, env(safe-area-inset-bottom));
+      right: max(20px, env(safe-area-inset-right));
+      width: 56px;
+      height: 56px;
+      background-color: #25D366;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+      z-index: 90;
+      transition: transform var(--transition);
+    }
+
+    @media (min-width: 768px) {
+      .whatsapp-float {
+        width: 60px;
+        height: 60px;
+        bottom: 24px;
+        right: 24px;
+      }
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.08);
+    }
+
+    .whatsapp-float svg {
+      width: 32px;
+      height: 32px;
+      color: var(--white);
+    }
+
+    /* FOOTER */
+    .site-footer {
+      background-color: var(--primary-wine);
+      color: var(--support-peach);
+      padding: 64px 0 24px;
+    }
+
+    .footer-grid {
+      display: grid;
+      gap: 40px;
+      margin-bottom: 40px;
+    }
+
+    .footer-col h4 {
+      color: var(--white);
+      font-size: 16px;
+      margin-bottom: 16px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      font-family: var(--font-body);
+      font-weight: 600;
+    }
+
+    .footer-col p,
+    .footer-col li {
+      color: var(--support-peach);
+      line-height: 1.7;
+      margin-bottom: 8px;
+    }
+
+    .footer-col a {
+      color: var(--support-peach);
+    }
+
+    .footer-col a:hover {
+      color: var(--white);
+    }
+
+    .footer-brand .logo {
+      color: var(--white);
+      margin-bottom: 12px;
+    }
+
+    .footer-brand .logo-mark {
+      color: var(--white);
+    }
+
+    .footer-tagline {
+      color: var(--support-peach);
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .footer-social {
+      display: flex;
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .footer-social a {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background-color: rgba(255, 255, 255, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color var(--transition);
+    }
+
+    .footer-social a:hover {
+      background-color: var(--primary-pink);
+    }
+
+    .footer-social svg {
+      width: 18px;
+      height: 18px;
+      color: var(--white);
+    }
+
+    .footer-bottom {
+      padding-top: 24px;
+      border-top: 1px solid rgba(242, 216, 194, 0.15);
+      text-align: center;
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.75);
+    }
+
+    .footer-bottom p {
+      color: rgba(255, 255, 255, 0.75);
+    }
+
+    /* TABLET */
+    @media (min-width: 768px) {
+      .container {
+        padding: 0 32px;
+      }
+
+      section {
+        padding: 80px 0;
+      }
+
+      .hero {
+        padding: 80px 0 96px;
+      }
+
+      .hero-inner {
+        text-align: center;
+        gap: 48px;
+      }
+
+      .hero-subtitle {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .hero-visual {
+        max-width: 480px;
+        margin: 0 auto;
+        width: 100%;
+      }
+
+      .hero-ctas {
+        flex-direction: row;
+        justify-content: center;
+      }
+
+      .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .ba-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .indicacao-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .sobre-grid {
+        text-align: center;
+        gap: 48px;
+      }
+
+      .sobre-image {
+        max-width: 480px;
+        margin: 0 auto;
+        width: 100%;
+      }
+
+      .sobre-credentials {
+        text-align: left;
+        max-width: 480px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1.5fr 1fr 1fr;
+      }
+
+      .cta-final-buttons {
+        flex-direction: row;
+        justify-content: center;
+      }
+
+      .hero-trust {
+        flex-direction: row;
+        align-items: center;
+        gap: 24px;
+        font-size: 14px;
+        justify-content: center;
+      }
+
+      .hero-trust-item {
+        gap: 8px;
+      }
+
+      .lentes-content {
+        grid-template-columns: 1fr 1fr;
+        gap: 32px;
+        align-items: start;
+      }
+    }
+
+    /* DESKTOP */
+    @media (min-width: 1024px) {
+      section {
+        padding: 96px 0;
+      }
+
+      .nav-toggle {
+        display: none;
+      }
+
+      .nav-menu {
+        display: flex;
+        position: static;
+        flex-direction: row;
+        align-items: center;
+        gap: 8px;
+        padding: 0;
+        background: transparent;
+        border: none;
+        box-shadow: none;
+      }
+
+      .nav-menu a {
+        padding: 10px 16px;
+        border: none;
+        font-size: 15px;
+      }
+
+      .nav-menu .btn {
+        margin-top: 0;
+        margin-left: 8px;
+      }
+
+      .hero-inner {
+        grid-template-columns: 1.1fr 1fr;
+        gap: 64px;
+        text-align: left;
+      }
+
+      .hero-subtitle {
+        margin-left: 0;
+        margin-right: 0;
+      }
+
+      .hero-ctas {
+        justify-content: flex-start;
+      }
+
+      .hero-trust {
+        justify-content: flex-start;
+        flex-wrap: nowrap;
+        gap: 12px;
+        font-size: 12px;
+      }
+
+      .hero-trust-item {
+        white-space: nowrap;
+      }
+
+      .hero-visual {
+        max-width: none;
+        margin: 0;
+      }
+
+      .features-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .ba-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .sobre-grid {
+        grid-template-columns: 1fr 1.2fr;
+        gap: 56px;
+        text-align: left;
+      }
+
+      .sobre-image {
+        max-width: none;
+        margin: 0;
+      }
+
+      .sobre-credentials {
+        margin-left: 0;
+        margin-right: 0;
+      }
+
+      .lentes-content {
+        grid-template-columns: 1.2fr 1fr;
+        gap: 48px;
+        align-items: start;
+      }
+
+      .section-header {
+        max-width: 900px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 2fr 1fr 1fr 1fr;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+
+    .visually-hidden {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .skip-link {
+      position: absolute;
+      top: -100px;
+      left: 16px;
+      background: var(--primary-wine);
+      color: var(--white);
+      padding: 12px 20px;
+      border-radius: var(--radius-md);
+      z-index: 200;
+      font-weight: 600;
+    }
+
+    .skip-link:focus {
+      top: 16px;
+      color: var(--white);
+    }
+  </style>
+</head>
+
+<body>
+
+  <a href="#main" class="skip-link">Pular para o conteúdo</a>
+
+  <!-- HEADER -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="#hero" class="logo" aria-label="Nacar Studio Dental, página inicial">
+        <svg class="logo-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <path
+            d="M20 4C12 4 6 10 6 18c0 6 4 10 6 14 1.5 3 3 4 4 4 1.5 0 2-1 3-3 1-2 0-4 1-4s0 2 1 4c1 2 1.5 3 3 3 1 0 2.5-1 4-4 2-4 6-8 6-14 0-8-6-14-14-14z"
+            stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" />
+          <path d="M16 14c2 0 3 2 4 2s2-2 4-2" stroke="#CC587C" stroke-width="2.2" stroke-linecap="round" />
+        </svg>
+        <span>Nacar Studio</span>
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menu de navegação">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="nav-menu" class="nav-menu" aria-label="Navegação principal">
+        <a href="#lentes">O que são</a>
+        <a href="#diferenciais">Diferenciais</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#processo">Como funciona</a>
+        <a href="#antes-depois">Resultados</a>
+        <a href="#faq">Dúvidas</a>
+        <a href="#cta-final" class="btn btn-primary">Agendar avaliação</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-inner">
+          <div class="hero-text">
+            <span class="hero-tagline">O sorriso que você sempre imaginou, entregue em São Paulo.</span>
+            <h1 id="hero-title">Lentes de Contato Dental de Alta Estética em São Paulo</h1>
+            <p class="hero-subtitle">Transformamos sorrisos com lentes ultrafinas de porcelana, sem desgaste excessivo
+              dos seus dentes naturais, com resultado que dura anos e beleza que ninguém esquece.</p>
+
+            <div class="hero-ctas">
+              <a href="#cta-final" class="btn btn-primary btn-large">Agendar avaliação gratuita</a>
+              <a href="#antes-depois" class="btn btn-secondary btn-large">Ver resultados reais</a>
+            </div>
+
+            <ul class="hero-trust" aria-label="Diferenciais rápidos">
+              <li class="hero-trust-item">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+                Avaliação gratuita
+              </li>
+              <li class="hero-trust-item">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+                Planejamento digital
+              </li>
+              <li class="hero-trust-item">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+                Resultado em poucas semanas
+              </li>
+            </ul>
+          </div>
+
+          <div class="hero-visual">
+            <img src="assets/images/hero.webp"
+              alt="Mulher sorrindo com lentes de contato dental aplicadas, demonstrando resultado natural e brilhante"
+              width="720" height="900" fetchpriority="high">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- O QUE SAO -->
+    <section id="lentes" class="section-bg-white" aria-labelledby="lentes-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="lentes-title">O que são lentes de contato para os dentes?</h2>
+        </div>
+
+        <div class="lentes-content">
+          <div class="lentes-text">
+            <p>Lentes de contato dental são lâminas ultrafinas de porcelana ou resina, com espessura de apenas 0,3mm,
+              que são aplicadas sobre a face dos dentes para corrigir cor, forma, tamanho e alinhamento.</p>
+            <p>São indicadas para quem deseja:</p>
+
+            <ul class="lentes-list">
+              <li>
+                <svg class="check-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+                Clarear dentes resistentes ao clareamento convencional
+              </li>
+              <li>
+                <svg class="check-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+                Fechar espaços e diastemas
+              </li>
+              <li>
+                <svg class="check-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+                Corrigir dentes lascados, desgastados ou irregulares
+              </li>
+              <li>
+                <svg class="check-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+                Harmonizar o tamanho e formato do sorriso
+              </li>
+              <li>
+                <svg class="check-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+                Eliminar manchas permanentes de forma definitiva
+              </li>
+            </ul>
+          </div>
+
+          <div class="lentes-aside">
+            <figure class="lentes-image">
+              <img src="assets/images/lentes-macro.webp"
+                alt="Macro de lentes de porcelana ultrafinas mostrando finura de 0,3mm e translucidez natural"
+                width="600" height="600" loading="lazy">
+            </figure>
+          </div>
+        </div>
+
+        <aside class="lentes-callout-full" aria-label="Destaque sobre preservação dental">
+          Diferente de outros procedimentos, as lentes preservam ao máximo a estrutura do dente natural. Em muitos
+          casos, não é necessário nenhum tipo de desgaste.
+        </aside>
+      </div>
+    </section>
+
+    <!-- DIFERENCIAIS -->
+    <section id="diferenciais" class="section-bg-cream" aria-labelledby="diferenciais-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="diferenciais-title">Por que escolher a Nacar Studio Dental?</h2>
+          <p>Especialistas exclusivos em estética do sorriso, no coração de São Paulo.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-image">
+              <img src="assets/images/diferencial-1.webp"
+                alt="Equipe de profissionais da Nacar Studio Dental em consultório moderno" width="480" height="320"
+                loading="lazy">
+            </div>
+            <div class="feature-body">
+              <div class="feature-number" aria-hidden="true">1</div>
+              <h3>Especialização exclusiva em lentes</h3>
+              <p>Nossa clínica foi criada com um único foco: lentes de contato dental. Não somos generalistas. Cada
+                protocolo, cada material e cada profissional da equipe é dedicado ao resultado estético mais preciso
+                possível.</p>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-image">
+              <img src="assets/images/diferencial-2.webp"
+                alt="Scanner intraoral 3D em uso para mapeamento digital dos dentes" width="480" height="320"
+                loading="lazy">
+            </div>
+            <div class="feature-body">
+              <div class="feature-number" aria-hidden="true">2</div>
+              <h3>Tecnologia de escaneamento digital</h3>
+              <p>Utilizamos scanner intraoral de última geração para mapear seu sorriso com precisão milimétrica antes
+                de qualquer procedimento. Você vê o resultado antes mesmo de começar o tratamento.</p>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-image">
+              <img src="assets/images/diferencial-3.webp"
+                alt="Tela com simulação digital do sorriso planejado em software DSD" width="480" height="320"
+                loading="lazy">
+            </div>
+            <div class="feature-body">
+              <div class="feature-number" aria-hidden="true">3</div>
+              <h3>Resultado previsível e documentado</h3>
+              <p>Antes da execução, desenvolvemos um mock-up digital do seu novo sorriso. Você aprova. Só então
+                produzimos as lentes.</p>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-image">
+              <img src="assets/images/diferencial-4.webp"
+                alt="Lentes ultrafinas de porcelana sobre dedo enluvado mostrando translucidez" width="480" height="320"
+                loading="lazy">
+            </div>
+            <div class="feature-body">
+              <div class="feature-number" aria-hidden="true">4</div>
+              <h3>Porcelana com laboratório parceiro premium</h3>
+              <p>Trabalhamos com laboratório de cerâmica dental certificado, utilizando porcelana feldspática e
+                dissilicato de lítio, os materiais mais translúcidos e duráveis do mercado.</p>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-image">
+              <img src="assets/images/diferencial-5.webp"
+                alt="Fachada premium da clínica Nacar Studio Dental em São Paulo" width="480" height="320"
+                loading="lazy">
+            </div>
+            <div class="feature-body">
+              <div class="feature-number" aria-hidden="true">5</div>
+              <h3>Localização central em São Paulo</h3>
+              <p>Nossa clínica fica em [bairro], São Paulo, fácil acesso de metrô e estacionamento conveniado.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE A DRA. -->
+    <section id="sobre" class="section-bg-white" aria-labelledby="sobre-title">
+      <div class="container">
+        <div class="sobre-grid">
+          <figure class="sobre-image">
+            <img src="assets/images/sobre-dra.webp"
+              alt="Retrato profissional da cirurgiã dentista responsável pela Nacar Studio Dental" width="600"
+              height="750" loading="lazy">
+            <div class="sobre-badge" aria-label="Registro profissional">
+              <strong>Cirurgiã Dentista</strong>
+              CRO-SP [Número]
+            </div>
+          </figure>
+
+          <div class="sobre-content">
+            <span class="hero-tagline">Quem cuida do seu sorriso</span>
+            <h2 id="sobre-title">Especialista em estética dental dedicada ao seu resultado</h2>
+            <p>À frente da Nacar Studio Dental está uma profissional com formação específica em estética dental e anos
+              de experiência exclusiva em lentes de contato dentais. Cada paciente é tratado com escuta atenta,
+              planejamento individual e honestidade total sobre o que esperar.</p>
+            <p>Nossa filosofia é simples: nenhum sorriso é igual ao outro, e nenhum tratamento deveria ser. Por isso
+              investimos tempo no diagnóstico, na simulação digital e no diálogo antes de qualquer procedimento.</p>
+
+            <ul class="sobre-credentials" aria-label="Credenciais profissionais">
+              <li>
+                <svg class="check-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+                Especialização em Dentística Estética
+              </li>
+              <li>
+                <svg class="check-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+                Formação em Digital Smile Design (DSD)
+              </li>
+              <li>
+                <svg class="check-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+                Atendimento exclusivo em estética do sorriso
+              </li>
+              <li>
+                <svg class="check-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+                Centenas de sorrisos transformados em São Paulo
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESSO -->
+    <section id="processo" class="section-bg-cream" aria-labelledby="processo-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="processo-title">Do primeiro contato ao sorriso transformado</h2>
+          <p>Um processo simples, transparente e totalmente personalizado para você.</p>
+        </div>
+
+        <ol class="process-list">
+          <li class="process-step">
+            <figure class="process-image">
+              <img src="assets/images/processo-1.webp"
+                alt="Dentista conversando com paciente em consulta de avaliação inicial" width="400" height="400"
+                loading="lazy">
+            </figure>
+            <div class="process-step-number" aria-hidden="true">1</div>
+            <div class="process-step-text">
+              <h3>Avaliação e Diagnóstico (Gratuito)</h3>
+              <p>Você agenda uma consulta sem compromisso. Examinamos seus dentes, ouvimos seus objetivos e explicamos
+                com honestidade o que as lentes podem fazer por você.</p>
+            </div>
+          </li>
+
+          <li class="process-step">
+            <figure class="process-image">
+              <img src="assets/images/processo-2.webp"
+                alt="Tela com software de Digital Smile Design exibindo simulação 3D do sorriso" width="400"
+                height="400" loading="lazy">
+            </figure>
+            <div class="process-step-number" aria-hidden="true">2</div>
+            <div class="process-step-text">
+              <h3>Planejamento Digital</h3>
+              <p>Realizamos o escaneamento intraoral e criamos o DSD (Digital Smile Design), uma simulação digital do
+                seu novo sorriso. Você aprova cada detalhe antes de avançar.</p>
+            </div>
+          </li>
+
+          <li class="process-step">
+            <figure class="process-image">
+              <img src="assets/images/processo-3.webp"
+                alt="Paciente vendo prévia do novo sorriso no espelho com expressão de surpresa positiva" width="400"
+                height="400" loading="lazy">
+            </figure>
+            <div class="process-step-number" aria-hidden="true">3</div>
+            <div class="process-step-text">
+              <h3>Mock-up físico (opcional)</h3>
+              <p>Para maior segurança, é possível testar um protótipo das lentes diretamente nos seus dentes por algumas
+                horas, sem colar nada, sem compromisso. Você usa, aprova, e decide.</p>
+            </div>
+          </li>
+
+          <li class="process-step">
+            <figure class="process-image">
+              <img src="assets/images/processo-4.webp"
+                alt="Profissional realizando preparo dental com instrumentos de precisão" width="400" height="400"
+                loading="lazy">
+            </figure>
+            <div class="process-step-number" aria-hidden="true">4</div>
+            <div class="process-step-text">
+              <h3>Preparo e moldagem</h3>
+              <p>Com a aprovação, realizamos o preparo mínimo necessário (em muitos casos nenhum desgaste) e fazemos a
+                impressão digital dos seus dentes para envio ao laboratório.</p>
+            </div>
+          </li>
+
+          <li class="process-step">
+            <figure class="process-image">
+              <img src="assets/images/processo-5.webp"
+                alt="Paciente celebrando o resultado final do tratamento com lentes de contato dental" width="400"
+                height="400" loading="lazy">
+            </figure>
+            <div class="process-step-number" aria-hidden="true">5</div>
+            <div class="process-step-text">
+              <h3>Instalação das lentes</h3>
+              <p>As lentes chegam prontas e são cimentadas com precisão. O resultado: imediato, duradouro e
+                completamente natural.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ANTES E DEPOIS -->
+    <section id="antes-depois" class="section-bg-peach" aria-labelledby="antes-depois-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="antes-depois-title">Resultados reais, sorrisos reais</h2>
+          <p>Veja a transformação de pacientes que decidiram confiar na Nacar Studio Dental.</p>
+        </div>
+
+        <div class="ba-grid">
+          <figure class="ba-card">
+            <div class="ba-pair">
+              <div class="ba-half">
+                <span class="ba-label antes">Antes</span>
+                <img src="assets/images/antes-1.webp" alt="Caso 1 antes, dentes amarelados antes do tratamento"
+                  width="400" height="400" loading="lazy">
+              </div>
+              <div class="ba-half">
+                <span class="ba-label depois">Depois</span>
+                <img src="assets/images/depois-1.webp"
+                  alt="Caso 1 depois, dentes brancos e alinhados após lentes de contato dental" width="400" height="400"
+                  loading="lazy">
+              </div>
+            </div>
+            <figcaption class="ba-caption">Caso 1, Clareamento e harmonização</figcaption>
+          </figure>
+
+          <figure class="ba-card">
+            <div class="ba-pair">
+              <div class="ba-half">
+                <span class="ba-label antes">Antes</span>
+                <img src="assets/images/antes-2.webp" alt="Caso 2 antes, dentes desgastados pelo tempo" width="400"
+                  height="400" loading="lazy">
+              </div>
+              <div class="ba-half">
+                <span class="ba-label depois">Depois</span>
+                <img src="assets/images/depois-2.webp" alt="Caso 2 depois, dentes restaurados com proporção natural"
+                  width="400" height="400" loading="lazy">
+              </div>
+            </div>
+            <figcaption class="ba-caption">Caso 2, Restauração de dentes desgastados</figcaption>
+          </figure>
+
+          <figure class="ba-card">
+            <div class="ba-pair">
+              <div class="ba-half">
+                <span class="ba-label antes">Antes</span>
+                <img src="assets/images/antes-3.webp" alt="Caso 3 antes, diastema visível entre dentes frontais"
+                  width="400" height="400" loading="lazy">
+              </div>
+              <div class="ba-half">
+                <span class="ba-label depois">Depois</span>
+                <img src="assets/images/depois-3.webp" alt="Caso 3 depois, espaço fechado com lentes de porcelana"
+                  width="400" height="400" loading="lazy">
+              </div>
+            </div>
+            <figcaption class="ba-caption">Caso 3, Fechamento de diastema</figcaption>
+          </figure>
+
+          <figure class="ba-card">
+            <div class="ba-pair">
+              <div class="ba-half">
+                <span class="ba-label antes">Antes</span>
+                <img src="assets/images/antes-4.webp" alt="Caso 4 antes, dentes envelhecidos com manchas" width="400"
+                  height="400" loading="lazy">
+              </div>
+              <div class="ba-half">
+                <span class="ba-label depois">Depois</span>
+                <img src="assets/images/depois-4.webp"
+                  alt="Caso 4 depois, sorriso renovado mantendo aparência natural madura" width="400" height="400"
+                  loading="lazy">
+              </div>
+            </div>
+            <figcaption class="ba-caption">Caso 4, Renovação de sorriso maduro</figcaption>
+          </figure>
+
+          <figure class="ba-card">
+            <div class="ba-pair">
+              <div class="ba-half">
+                <span class="ba-label antes">Antes</span>
+                <img src="assets/images/antes-5.webp" alt="Caso 5 antes, dente frontal lascado visível no sorriso"
+                  width="400" height="400" loading="lazy">
+              </div>
+              <div class="ba-half">
+                <span class="ba-label depois">Depois</span>
+                <img src="assets/images/depois-5.webp"
+                  alt="Caso 5 depois, dente reconstruído com lente de contato dental" width="400" height="400"
+                  loading="lazy">
+              </div>
+            </div>
+            <figcaption class="ba-caption">Caso 5, Correção de fratura dental</figcaption>
+          </figure>
+
+          <figure class="ba-card">
+            <div class="ba-pair">
+              <div class="ba-half">
+                <span class="ba-label antes">Antes</span>
+                <img src="assets/images/antes-6.webp" alt="Caso 6 antes, dentes irregulares e assimétricos" width="400"
+                  height="400" loading="lazy">
+              </div>
+              <div class="ba-half">
+                <span class="ba-label depois">Depois</span>
+                <img src="assets/images/depois-6.webp" alt="Caso 6 depois, sorriso harmonizado e simétrico com lentes"
+                  width="400" height="400" loading="lazy">
+              </div>
+            </div>
+            <figcaption class="ba-caption">Caso 6, Harmonização de formato</figcaption>
+          </figure>
+        </div>
+
+        <p class="ba-support">Cada sorriso é único. Os resultados que você vê aqui foram alcançados com planejamento
+          individualizado, materiais de primeira linha e uma equipe comprometida com a excelência. Nenhum filtro.
+          Nenhuma edição. Só porcelana e precisão.</p>
+      </div>
+    </section>
+
+    <!-- PARA QUEM -->
+    <section id="indicacao" class="section-bg-white" aria-labelledby="indicacao-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="indicacao-title">Lentes de contato dental são para você?</h2>
+        </div>
+
+        <div class="indicacao-grid">
+          <article class="indicacao-card indicado">
+            <h3>Indicado para</h3>
+            <p>As lentes são indicadas para adultos com dentes saudáveis que desejam corrigir questões estéticas como:
+            </p>
+            <ul>
+              <li>
+                <svg class="check-icon success" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                  aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+                Cor amarelada ou acinzentada que não responde ao clareamento
+              </li>
+              <li>
+                <svg class="check-icon success" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                  aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+                Dentes curtos, desgastados pelo tempo ou pelo bruxismo leve
+              </li>
+              <li>
+                <svg class="check-icon success" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                  aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+                Formato irregular ou assimétrico
+              </li>
+              <li>
+                <svg class="check-icon success" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                  aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+                Espaços entre os dentes
+              </li>
+              <li>
+                <svg class="check-icon success" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                  aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+                Dentes levemente tortos (sem necessidade de ortodontia)
+              </li>
+              <li>
+                <svg class="check-icon success" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                  aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+                Fraturas ou lascas visíveis
+              </li>
+            </ul>
+          </article>
+
+          <article class="indicacao-card nao-indicado">
+            <h3>Não é indicado para</h3>
+            <p>Pacientes com bruxismo severo não controlado, gengivite ativa ou necessidade de tratamento ortodôntico
+              extenso. Nesses casos, orientamos o caminho mais adequado antes de qualquer procedimento estético.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section-bg-cream" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="faq-title">Dúvidas frequentes sobre lentes de contato dental</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary class="faq-summary">
+              As lentes de contato dental machucam?
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
+              </svg>
+            </summary>
+            <div class="faq-answer">Não. O procedimento é realizado com anestesia local quando necessário. A aplicação
+              das lentes em si é indolor. Após a instalação, pode haver leve sensibilidade nos primeiros dias, algo
+              completamente normal e temporário.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              Quanto tempo duram as lentes de porcelana?
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
+              </svg>
+            </summary>
+            <div class="faq-answer">Com higiene adequada e visitas regulares ao dentista, lentes de porcelana bem
+              instaladas duram entre 10 e 20 anos. São um investimento de longo prazo no seu sorriso.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              Precisa desgastar os dentes?
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
+              </svg>
+            </summary>
+            <div class="faq-answer">Depende do caso. As lentes de contato dental foram projetadas para minimizar ou
+              eliminar o desgaste. Na maioria dos nossos pacientes, nenhum desgaste é necessário. Avaliamos isso com
+              precisão na consulta de planejamento.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              Posso comer normalmente com as lentes?
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
+              </svg>
+            </summary>
+            <div class="faq-answer">Sim. Após a adaptação, você come normalmente. Apenas evitamos morder objetos duros
+              diretamente com as lentes (abrir embalagens, morder chicletes excessivamente), hábitos que preservamos
+              também nos dentes naturais.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              Quanto custa?
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
+              </svg>
+            </summary>
+            <div class="faq-answer">O valor varia conforme o número de lentes e o material escolhido. Trabalhamos com
+              parcelamento facilitado e orientamos cada paciente na melhor opção para seu caso e orçamento. Solicite um
+              orçamento sem compromisso.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              Funciona em dentes com restaurações?
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
+              </svg>
+            </summary>
+            <div class="faq-answer">Em muitos casos, sim. Avaliamos a condição de cada dente na consulta diagnóstica.
+              Dentes com restaurações existentes podem receber lentes dependendo do estado clínico de cada caso.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section id="cta-final" class="section-bg-wine cta-final" aria-labelledby="cta-title">
+      <div class="container">
+        <h2 id="cta-title">Seu sorriso novo começa com uma conversa.</h2>
+        <p>Agende agora sua avaliação gratuita com um dos especialistas da Nacar Studio Dental. Sem compromisso. Sem
+          pressão. Com toda a honestidade sobre o que as lentes podem, ou não, fazer por você.</p>
+        <p>Em São Paulo, a transformação que você sempre quis está a uma consulta de distância.</p>
+
+        <div class="cta-final-buttons">
+          <a href="#" class="btn btn-primary btn-large" aria-label="Agendar avaliação gratuita">Quero agendar minha
+            avaliação gratuita</a>
+          <a href="https://wa.me/" class="btn btn-secondary btn-large" aria-label="Conversar pelo WhatsApp">Falar pelo
+            WhatsApp agora</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- WHATSAPP -->
+  <a href="https://wa.me/" class="whatsapp-float" aria-label="Conversar pelo WhatsApp" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path
+        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 2C6.477 2 2 6.477 2 12c0 1.823.49 3.53 1.343 5.001L2 22l5.146-1.32A9.953 9.953 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2z" />
+    </svg>
+  </a>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-brand">
+          <a href="#hero" class="logo" aria-label="Nacar Studio Dental">
+            <svg class="logo-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path
+                d="M20 4C12 4 6 10 6 18c0 6 4 10 6 14 1.5 3 3 4 4 4 1.5 0 2-1 3-3 1-2 0-4 1-4s0 2 1 4c1 2 1.5 3 3 3 1 0 2.5-1 4-4 2-4 6-8 6-14 0-8-6-14-14-14z"
+                stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" />
+              <path d="M16 14c2 0 3 2 4 2s2-2 4-2" stroke="#CC587C" stroke-width="2.2" stroke-linecap="round" />
+            </svg>
+            <span>Nacar Studio</span>
+          </a>
+          <p class="footer-tagline">Especialistas em lentes<br>de contato dental em São Paulo.</p>
+
+          <div class="footer-social" aria-label="Redes sociais">
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+              </svg>
+            </a>
+            <a href="#" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+              </svg>
+            </a>
+            <a href="#" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contato</h4>
+          <ul>
+            <li>[Endereço, a definir]</li>
+            <li>WhatsApp: [Número, a definir]</li>
+            <li><a href="mailto:contato@nacarstudio.com.br">contato@nacarstudio.com.br</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Horário</h4>
+          <ul>
+            <li>Segunda a sexta</li>
+            <li>8h às 19h</li>
+            <li>Sábados</li>
+            <li>8h às 13h</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Links rápidos</h4>
+          <ul>
+            <li><a href="#lentes">O que são lentes de contato dental</a></li>
+            <li><a href="#processo">Como funciona</a></li>
+            <li><a href="#antes-depois">Antes e depois</a></li>
+            <li><a href="#cta-final">Agendar avaliação</a></li>
+            <li><a href="#">Política de privacidade</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> Nacar Studio Dental, Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // Mobile menu toggle
+      const navToggle = document.querySelector('.nav-toggle');
+      const navMenu = document.getElementById('nav-menu');
+
+      navToggle.addEventListener('click', function () {
+        const expanded = this.getAttribute('aria-expanded') === 'true';
+        this.setAttribute('aria-expanded', String(!expanded));
+        navMenu.setAttribute('data-open', String(!expanded));
+        this.setAttribute('aria-label', expanded ? 'Abrir menu de navegação' : 'Fechar menu de navegação');
+      });
+
+      // Close mobile menu when clicking link
+      navMenu.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () {
+          if (window.innerWidth < 1024) {
+            navToggle.setAttribute('aria-expanded', 'false');
+            navMenu.setAttribute('data-open', 'false');
+            navToggle.setAttribute('aria-label', 'Abrir menu de navegação');
+          }
+        });
+      });
+
+      // Close on resize to desktop
+      window.addEventListener('resize', function () {
+        if (window.innerWidth >= 1024) {
+          navToggle.setAttribute('aria-expanded', 'false');
+          navMenu.setAttribute('data-open', 'false');
+        }
+      });
+
+      // Current year
+      document.getElementById('current-year').textContent = new Date().getFullYear();
+
+      // Close FAQ siblings when one opens (accordion behavior)
+      document.querySelectorAll('.faq-item').forEach(function (item) {
+        item.addEventListener('toggle', function () {
+          if (this.open) {
+            document.querySelectorAll('.faq-item').forEach(function (other) {
+              if (other !== item && other.open) {
+                other.open = false;
+              }
+            });
+          }
+        });
+      });
+
+      // Reveal on scroll (subtle)
+      if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.style.opacity = '1';
+              entry.target.style.transform = 'translateY(0)';
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+        document.querySelectorAll('.feature-card, .process-step, .ba-card, .indicacao-card, .faq-item').forEach(function (el) {
+          el.style.opacity = '0';
+          el.style.transform = 'translateY(20px)';
+          el.style.transition = 'opacity 500ms ease, transform 500ms ease';
+          observer.observe(el);
+        });
+      }
+    })();
+  </script>
+
+</body>
+
+</html>
